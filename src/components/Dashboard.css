@@ -1,0 +1,100 @@
+.dashboard {
+  position: absolute;
+  top: 15px;
+
+  width: 320px;
+
+  background: white;
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+
+  z-index: 9999;
+
+  font-family: Arial, sans-serif;
+}
+
+/* LEFT MAP - 2015 */
+.dashboard-2015 {
+  left: 15px;
+}
+
+/* RIGHT MAP - 2025 */
+.dashboard-2025 {
+  right: 15px;
+}
+
+.dashboard-header {
+  padding: 14px 18px;
+  color: white;
+}
+
+.dashboard-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Blue Theme for 2015 */
+.dashboard-2015 .dashboard-header {
+  background: #1565c0;
+}
+
+/* Green Theme for 2025 */
+.dashboard-2025 .dashboard-header {
+  background: #2e7d32;
+}
+
+.dashboard-content {
+  padding: 18px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 0;
+
+  border-bottom: 1px solid #ececec;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.label {
+  color: #666;
+  font-weight: 500;
+}
+
+.value {
+  color: #222;
+  font-weight: 600;
+}
+
+/* NDVI badge colors */
+.dashboard-2015 .ndvi-value {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.dashboard-2025 .ndvi-value {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.ndvi-value {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 16px;
+}
+
+.no-data {
+  padding: 20px;
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+}
